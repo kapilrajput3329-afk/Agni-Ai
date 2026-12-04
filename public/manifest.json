@@ -1,0 +1,15 @@
+{
+  "name": "Agni AI",
+  "short_name": "Agni AI",
+  "description": "Dostana AI chatbot",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f7f5f0",
+  "theme_color": "#e8590c",
+  "lang": "hi",
+  "icons": [
+    { "src": "/icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
