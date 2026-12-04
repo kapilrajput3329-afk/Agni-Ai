@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Agni AI</title>
+  <link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#e8590c">
+<link rel="apple-touch-icon" href="/icon.png">
 <style>
 :root{--bg:#f7f5f0;--surface:#fff;--text:#1f1d1a;--muted:#6f6b63;--accent:#e8590c;--bot:#fff;--border:#e4e0d7;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:dark){:root{--bg:#1c1b19;--surface:#262522;--text:#efece6;--muted:#9a958b;--bot:#2b2a27;--border:#3a3833;color-scheme:dark}}
@@ -91,5 +94,6 @@ if(SR){
 }
 showHint();
 </script>
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js');
 </body>
 </html>
