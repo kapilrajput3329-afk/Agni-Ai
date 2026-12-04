@@ -93,7 +93,7 @@ if(SR){
   mic.onclick = () => { if(mic.classList.contains('on')){ rec.stop(); return; } base = input.value.trim(); try{ rec.start(); mic.classList.add('on'); }catch(e){} };
 }
 showHint();
-</script>
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js');
+</script>
 </body>
 </html>
